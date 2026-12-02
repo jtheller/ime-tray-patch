@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One catalog for the installer and Explorer's native STRINGTABLE. langids
+     are Windows resource language IDs (hex); {0} is a name, state or OS error. -->
+<locales>
+  <locale tag="en" langids="0409 0009 0809 0000">
+    <name>Compact IME Indicator</name>
+    <purpose>Keep the input mode button in one taskbar slot. Standard keyboards keep their language selector.</purpose>
+    <guide>Click Install, then right-click the taskbar and select Toolbars → {0}. Clear the same item to restore the original layout.</guide>
+    <install>Install</install><uninstall>Uninstall</uninstall><close>Close</close>
+    <status>Status: {0}</status><enabled>Enabled</enabled><absent>Not installed</absent>
+    <registered>Installed. Enable the toolbar and the Windows input indicator.</registered>
+    <ready>Installed. Right-click the taskbar and select Toolbars → {0}.</ready>
+    <upgrade>An older version is installed. If “{0}” is checked in Toolbars, clear it, then click Install.</upgrade>
+    <removed>Uninstalled.</removed><inUse>Unregistered. Explorer is still using the old component. Click Uninstall again after your next sign-in to remove the file.</inUse>
+    <uncheck>First right-click the taskbar, open Toolbars and clear “{0}”. Then try again.</uncheck>
+    <unsupported>This patch requires the classic taskbar on 64-bit Windows 10, version 2004 through 22H2.</unsupported>
+    <ownership>The existing registration belongs to another component. No changes were made.</ownership>
+    <checksum>The installed component does not match this package. Uninstall it and try again.</checksum>
+    <refreshError>Could not refresh the toolbar list: {0}</refreshError>
+  </locale>
+  <locale tag="zh-Hans" langids="0804 1004 0004">
+    <name>IME 单格状态</name>
+    <purpose>把输入模式按钮放在任务栏的一格里。普通键盘保留语言选择器。</purpose>
+    <guide>点「安装补丁」，再右键任务栏，选择「工具栏 → {0}」。取消勾选同一项即可恢复原样。</guide>
+    <install>安装补丁</install><uninstall>卸载补丁</uninstall><close>关闭</close>
+    <status>状态：{0}</status><enabled>已启用</enabled><absent>未安装</absent>
+    <registered>已安装。请勾选工具栏，并打开 Windows 输入指示器。</registered>
+    <ready>已安装。请右键任务栏，选择「工具栏 → {0}」。</ready>
+    <upgrade>已装有旧版。如果「工具栏」里的「{0}」已勾选，请先取消勾选，再点「安装补丁」。</upgrade>
+    <removed>已卸载。</removed><inUse>已取消注册。资源管理器仍在使用旧组件，下次登录后再点一次「卸载补丁」即可清理文件。</inUse>
+    <uncheck>请先右键任务栏，在「工具栏」里取消勾选「{0}」，再重试。</uncheck>
+    <unsupported>此补丁适用于 64 位 Windows 10 2004 至 22H2 的经典任务栏。</unsupported>
+    <ownership>已有注册项属于其他组件，未作修改。</ownership>
+    <checksum>已安装的组件与此安装包不符。请先卸载，再重试。</checksum>
+    <refreshError>无法刷新工具栏列表：{0}</refreshError>
+  </locale>
+  <locale tag="zh-Hant" langids="0404 0c04 1404 7c04">
+    <name>IME 單格狀態</name>
+    <purpose>讓輸入模式按鈕只佔工作列的一格。一般鍵盤會保留語言選擇器。</purpose>
+    <guide>按一下「安裝」，再以滑鼠右鍵按一下工作列，選取「工具列 → {0}」。取消勾選同一項即可還原。</guide>
+    <install>安裝</install><uninstall>解除安裝</uninstall><close>關閉</close>
+    <status>狀態：{0}</status><enabled>已啟用</enabled><absent>尚未安裝</absent>
+    <registered>已安裝。請勾選工具列，並開啟 Windows 輸入指示器。</registered>
+    <ready>已安裝。請以滑鼠右鍵按一下工作列，選取「工具列 → {0}」。</ready>
+    <upgrade>已安裝舊版。如果「工具列」中的「{0}」已勾選，請先取消勾選，再按「安裝」。</upgrade>
+    <removed>已解除安裝。</removed><inUse>已取消註冊。檔案總管仍在使用舊元件。下次登入後，再按一次「解除安裝」即可移除檔案。</inUse>
+    <uncheck>請先以滑鼠右鍵按一下工作列，在「工具列」中取消勾選「{0}」，然後重試。</uncheck>
+    <unsupported>此修補程式適用於 64 位元 Windows 10 2004 至 22H2 的傳統工作列。</unsupported>
+    <ownership>現有的註冊項目屬於其他元件，未做任何變更。</ownership>
+    <checksum>已安裝的元件與此安裝套件不符。請先解除安裝，再試一次。</checksum>
+    <refreshError>無法重新整理工具列清單：{0}</refreshError>
+  </locale>
+  <locale tag="ja" langids="0411 0011">
+    <name>コンパクト IME 表示</name>
+    <purpose>入力モードのボタンをタスクバーの 1 枠に収めます。通常のキーボードでは言語の切り替えボタンがそのまま使えます。</purpose>
+    <guide>「インストール」をクリックし、タスクバーを右クリックして「ツール バー → {0}」を選びます。同じ項目のチェックを外すと元に戻ります。</guide>
+    <install>インストール</install><uninstall>アンインストール</uninstall><close>閉じる</close>
+    <status>状態：{0}</status><enabled>有効</enabled><absent>未インストール</absent>
+    <registered>インストール済みです。ツール バーと Windows の入力インジケーターを有効にしてください。</registered>
+    <ready>インストールしました。タスクバーを右クリックし、「ツール バー → {0}」を選んでください。</ready>
+    <upgrade>旧バージョンがインストールされています。「ツール バー」の「{0}」にチェックがあれば外してから、「インストール」をクリックしてください。</upgrade>
+    <removed>アンインストールしました。</removed><inUse>登録を解除しました。エクスプローラーが古いファイルを使用中です。次回のサインイン後にもう一度「アンインストール」をクリックすると削除できます。</inUse>
+    <uncheck>タスクバーを右クリックし、「ツール バー」の「{0}」のチェックを外してから、もう一度お試しください。</uncheck>
+    <unsupported>このパッチは 64 ビット版 Windows 10（バージョン 2004 ～ 22H2）の従来のタスクバーに対応しています。</unsupported>
+    <ownership>既存の登録は別のコンポーネントのものです。変更は行っていません。</ownership>
+    <checksum>インストール済みのコンポーネントがこのパッケージと一致しません。アンインストールしてからお試しください。</checksum>
+    <refreshError>ツール バーの一覧を更新できませんでした：{0}</refreshError>
+  </locale>
+  <locale tag="ko" langids="0412 0012">
+    <name>한 칸 입력 모드 표시기</name>
+    <purpose>입력 모드 단추가 작업 표시줄에서 한 칸만 차지합니다. 일반 키보드에서는 언어 선택 단추가 그대로 유지됩니다.</purpose>
+    <guide>설치를 누른 후 작업 표시줄을 마우스 오른쪽 단추로 클릭하고 도구 모음 → {0} 항목을 선택하세요. 같은 항목의 선택을 해제하면 원래대로 돌아갑니다.</guide>
+    <install>설치</install><uninstall>제거</uninstall><close>닫기</close>
+    <status>상태: {0}</status><enabled>사용 중</enabled><absent>설치되지 않음</absent>
+    <registered>설치되었습니다. 도구 모음과 Windows 입력 표시기를 켜세요.</registered>
+    <ready>설치되었습니다. 작업 표시줄을 마우스 오른쪽 단추로 클릭하고 도구 모음 → {0} 항목을 선택하세요.</ready>
+    <upgrade>이전 버전이 설치되어 있습니다. 도구 모음에서 ‘{0}’ 항목이 선택되어 있으면 선택을 해제하고 설치를 누르세요.</upgrade>
+    <removed>제거되었습니다.</removed><inUse>등록을 해제했습니다. 파일 탐색기가 이전 구성 요소를 사용 중입니다. 다음 로그인 후 제거를 다시 누르면 파일이 삭제됩니다.</inUse>
+    <uncheck>먼저 작업 표시줄을 마우스 오른쪽 단추로 클릭하고 도구 모음에서 ‘{0}’ 선택을 해제한 다음 다시 시도하세요.</uncheck>
+    <unsupported>이 패치는 64비트 Windows 10 버전 2004~22H2의 기본 작업 표시줄에서 사용할 수 있습니다.</unsupported>
+    <ownership>기존 등록 항목이 다른 구성 요소에 속해 있어 변경하지 않았습니다.</ownership>
+    <checksum>설치된 구성 요소가 이 패키지와 일치하지 않습니다. 제거한 후 다시 시도하세요.</checksum>
+    <refreshError>도구 모음 목록을 새로 고칠 수 없습니다: {0}</refreshError>
+  </locale>
+  <locale tag="de" langids="0407 0007">
+    <name>Kompakte Eingabeanzeige</name>
+    <purpose>Die Schaltfläche für den Eingabemodus belegt nur einen Platz in der Taskleiste. Bei normalen Tastaturen bleibt die Sprachauswahl sichtbar.</purpose>
+    <guide>Klicken Sie auf „Installieren“. Klicken Sie dann mit der rechten Maustaste auf die Taskleiste und wählen Sie „Symbolleisten → {0}“. Entfernen Sie das Häkchen, um die ursprüngliche Ansicht wiederherzustellen.</guide>
+    <install>Installieren</install><uninstall>Deinstallieren</uninstall><close>Schließen</close>
+    <status>Status: {0}</status><enabled>Aktiviert</enabled><absent>Nicht installiert</absent>
+    <registered>Installiert. Aktivieren Sie die Symbolleiste und den Windows-Eingabeindikator.</registered>
+    <ready>Installiert. Klicken Sie mit der rechten Maustaste auf die Taskleiste und wählen Sie „Symbolleisten → {0}“.</ready>
+    <upgrade>Eine ältere Version ist installiert. Entfernen Sie unter „Symbolleisten“ gegebenenfalls das Häkchen bei „{0}“ und klicken Sie auf „Installieren“.</upgrade>
+    <removed>Deinstalliert.</removed><inUse>Die Registrierung wurde entfernt. Der Explorer verwendet die alte Datei noch. Klicken Sie nach der nächsten Anmeldung erneut auf „Deinstallieren“, um sie zu löschen.</inUse>
+    <uncheck>Klicken Sie mit der rechten Maustaste auf die Taskleiste und entfernen Sie unter „Symbolleisten“ das Häkchen bei „{0}“. Versuchen Sie es dann erneut.</uncheck>
+    <unsupported>Dieser Patch benötigt die klassische Taskleiste von Windows 10 (64 Bit), Version 2004 bis 22H2.</unsupported>
+    <ownership>Der vorhandene Registrierungseintrag gehört zu einer anderen Komponente. Es wurde nichts geändert.</ownership>
+    <checksum>Die installierte Komponente stimmt nicht mit diesem Paket überein. Deinstallieren Sie sie und versuchen Sie es erneut.</checksum>
+    <refreshError>Die Liste der Symbolleisten konnte nicht aktualisiert werden: {0}</refreshError>
+  </locale>
+  <locale tag="fr" langids="040c 000c 0c0c">
+    <name>Indicateur de saisie compact</name>
+    <purpose>Le bouton du mode de saisie occupe un seul emplacement dans la barre des tâches. Les claviers ordinaires conservent leur sélecteur de langue.</purpose>
+    <guide>Cliquez sur « Installer », puis faites un clic droit sur la barre des tâches et choisissez « Barres d’outils → {0} ». Décochez la même option pour rétablir l’affichage d’origine.</guide>
+    <install>Installer</install><uninstall>Désinstaller</uninstall><close>Fermer</close>
+    <status>État : {0}</status><enabled>Activé</enabled><absent>Non installé</absent>
+    <registered>Installé. Activez la barre d’outils et l’indicateur de saisie de Windows.</registered>
+    <ready>Installé. Faites un clic droit sur la barre des tâches et choisissez « Barres d’outils → {0} ».</ready>
+    <upgrade>Une ancienne version est installée. Si « {0} » est coché dans « Barres d’outils », décochez-le, puis cliquez sur « Installer ».</upgrade>
+    <removed>Désinstallé.</removed><inUse>L’inscription a été supprimée. L’Explorateur utilise encore l’ancien fichier. Après votre prochaine connexion, cliquez à nouveau sur « Désinstaller » pour le supprimer.</inUse>
+    <uncheck>Faites un clic droit sur la barre des tâches et décochez « {0} » dans « Barres d’outils » avant de réessayer.</uncheck>
+    <unsupported>Ce correctif nécessite la barre des tâches classique de Windows 10 64 bits, version 2004 à 22H2.</unsupported>
+    <ownership>L’inscription existante appartient à un autre composant. Aucune modification n’a été apportée.</ownership>
+    <checksum>Le composant installé ne correspond pas à ce paquet. Désinstallez-le et réessayez.</checksum>
+    <refreshError>Impossible d’actualiser la liste des barres d’outils : {0}</refreshError>
+  </locale>
+  <locale tag="es" langids="0c0a 040a 080a 000a">
+    <name>Indicador de entrada compacto</name>
+    <purpose>El botón del modo de entrada ocupa un solo espacio en la barra de tareas. Los teclados normales conservan el selector de idioma.</purpose>
+    <guide>Haz clic en «Instalar». Luego haz clic con el botón derecho en la barra de tareas y elige «Barras de herramientas → {0}». Desmarca esa opción para volver al diseño original.</guide>
+    <install>Instalar</install><uninstall>Desinstalar</uninstall><close>Cerrar</close>
+    <status>Estado: {0}</status><enabled>Activado</enabled><absent>No instalado</absent>
+    <registered>Instalado. Activa la barra de herramientas y el indicador de entrada de Windows.</registered>
+    <ready>Instalado. Haz clic con el botón derecho en la barra de tareas y elige «Barras de herramientas → {0}».</ready>
+    <upgrade>Hay una versión anterior instalada. Si «{0}» está marcado en «Barras de herramientas», desmárcalo y haz clic en «Instalar».</upgrade>
+    <removed>Desinstalado.</removed><inUse>Se ha eliminado el registro. El Explorador aún utiliza el archivo anterior. Vuelve a hacer clic en «Desinstalar» después del próximo inicio de sesión para borrarlo.</inUse>
+    <uncheck>Haz clic con el botón derecho en la barra de tareas y desmarca «{0}» en «Barras de herramientas». Luego vuelve a intentarlo.</uncheck>
+    <unsupported>Este parche requiere la barra de tareas clásica de Windows 10 de 64 bits, versiones 2004 a 22H2.</unsupported>
+    <ownership>El registro existente pertenece a otro componente. No se ha realizado ningún cambio.</ownership>
+    <checksum>El componente instalado no coincide con este paquete. Desinstálalo y vuelve a intentarlo.</checksum>
+    <refreshError>No se pudo actualizar la lista de barras de herramientas: {0}</refreshError>
+  </locale>
+  <locale tag="it" langids="0410 0010">
+    <name>Indicatore di input compatto</name>
+    <purpose>Il pulsante della modalità di input occupa un solo spazio sulla barra delle applicazioni. Le tastiere standard mantengono il selettore della lingua.</purpose>
+    <guide>Fai clic su «Installa», poi fai clic con il pulsante destro sulla barra delle applicazioni e scegli «Barre degli strumenti → {0}». Deseleziona la stessa voce per ripristinare la disposizione originale.</guide>
+    <install>Installa</install><uninstall>Disinstalla</uninstall><close>Chiudi</close>
+    <status>Stato: {0}</status><enabled>Attivo</enabled><absent>Non installato</absent>
+    <registered>Installato. Attiva la barra degli strumenti e l’indicatore di input di Windows.</registered>
+    <ready>Installato. Fai clic con il pulsante destro sulla barra delle applicazioni e scegli «Barre degli strumenti → {0}».</ready>
+    <upgrade>È installata una versione precedente. Se «{0}» è selezionato in «Barre degli strumenti», deselezionalo e fai clic su «Installa».</upgrade>
+    <removed>Disinstallato.</removed><inUse>La registrazione è stata rimossa. Esplora file sta ancora usando il vecchio file. Dopo il prossimo accesso, fai di nuovo clic su «Disinstalla» per eliminarlo.</inUse>
+    <uncheck>Fai clic con il pulsante destro sulla barra delle applicazioni, deseleziona «{0}» in «Barre degli strumenti» e riprova.</uncheck>
+    <unsupported>Questa patch richiede la barra delle applicazioni classica di Windows 10 a 64 bit, dalla versione 2004 alla 22H2.</unsupported>
+    <ownership>La registrazione esistente appartiene a un altro componente. Non è stata apportata alcuna modifica.</ownership>
+    <checksum>Il componente installato non corrisponde a questo pacchetto. Disinstallalo e riprova.</checksum>
+    <refreshError>Impossibile aggiornare l’elenco delle barre degli strumenti: {0}</refreshError>
+  </locale>
+  <locale tag="pt" langids="0416 0816 0016">
+    <name>Indicador de entrada compacto</name>
+    <purpose>O botão do modo de entrada ocupa apenas um espaço na barra de tarefas. Os teclados comuns mantêm o seletor de idioma.</purpose>
+    <guide>Clique em «Instalar». Depois, clique com o botão direito na barra de tarefas e selecione «Barras de ferramentas → {0}». Desmarque a mesma opção para voltar à disposição original.</guide>
+    <install>Instalar</install><uninstall>Desinstalar</uninstall><close>Fechar</close>
+    <status>Estado: {0}</status><enabled>Ativado</enabled><absent>Não instalado</absent>
+    <registered>Instalado. Ative a barra de ferramentas e o indicador de entrada do Windows.</registered>
+    <ready>Instalado. Clique com o botão direito na barra de tarefas e selecione «Barras de ferramentas → {0}».</ready>
+    <upgrade>Está instalada uma versão anterior. Se «{0}» estiver selecionado em «Barras de ferramentas», desmarque a opção e clique em «Instalar».</upgrade>
+    <removed>Desinstalado.</removed><inUse>O componente já não está registado, mas o Explorador ainda o está a usar. Após o próximo início de sessão, clique novamente em «Desinstalar» para o remover.</inUse>
+    <uncheck>Clique com o botão direito na barra de tarefas, desmarque «{0}» em «Barras de ferramentas» e tente novamente.</uncheck>
+    <unsupported>Esta atualização requer a barra de tarefas clássica do Windows 10 de 64 bits, da versão 2004 à 22H2.</unsupported>
+    <ownership>A entrada existente pertence a outro componente. Nenhuma alteração foi feita.</ownership>
+    <checksum>O componente instalado não corresponde a este pacote. Desinstale-o e tente novamente.</checksum>
+    <refreshError>Não foi possível atualizar a lista de barras de ferramentas: {0}</refreshError>
+  </locale>
+  <locale tag="ru" langids="0419 0019">
+    <name>Компактный индикатор ввода</name>
+    <purpose>Кнопка режима ввода занимает одно место на панели задач. Для обычных клавиатур сохраняется переключатель языков.</purpose>
+    <guide>Нажмите «Установить», затем щёлкните правой кнопкой мыши на панели задач и выберите «Панели → {0}». Чтобы вернуть исходный вид, снимите этот флажок.</guide>
+    <install>Установить</install><uninstall>Удалить</uninstall><close>Закрыть</close>
+    <status>Состояние: {0}</status><enabled>Включено</enabled><absent>Не установлено</absent>
+    <registered>Установлено. Включите панель инструментов и индикатор ввода Windows.</registered>
+    <ready>Установлено. Щёлкните правой кнопкой мыши на панели задач и выберите «Панели → {0}».</ready>
+    <upgrade>Установлена предыдущая версия. Если в меню «Панели» отмечен пункт «{0}», снимите флажок, затем нажмите «Установить».</upgrade>
+    <removed>Удалено.</removed><inUse>Регистрация отменена. Проводник ещё использует старый файл. Чтобы удалить его, после следующего входа нажмите «Удалить» ещё раз.</inUse>
+    <uncheck>Щёлкните правой кнопкой мыши на панели задач и снимите флажок «{0}» в меню «Панели». Затем повторите попытку.</uncheck>
+    <unsupported>Для работы нужна классическая панель задач 64-разрядной Windows 10 версии с 2004 по 22H2.</unsupported>
+    <ownership>Существующая запись относится к другому компоненту. Изменения не внесены.</ownership>
+    <checksum>Установленный компонент не соответствует этому пакету. Удалите компонент и повторите попытку.</checksum>
+    <refreshError>Не удалось обновить список панелей инструментов: {0}</refreshError>
+  </locale>
+  <locale tag="ar" langids="0401 0001 0c01">
+    <name>مؤشر الإدخال المصغّر</name>
+    <purpose>يشغل زر وضع الإدخال خانة واحدة في شريط المهام. تحتفظ لوحات المفاتيح العادية بزر اختيار اللغة.</purpose>
+    <guide>انقر على «تثبيت»، ثم انقر بزر الفأرة الأيمن على شريط المهام واختر «{0}» من قائمة «أشرطة الأدوات». أزل علامة الاختيار للعودة إلى العرض الأصلي.</guide>
+    <install>تثبيت</install><uninstall>إلغاء التثبيت</uninstall><close>إغلاق</close>
+    <status>الحالة: {0}</status><enabled>مفعّل</enabled><absent>غير مثبّت</absent>
+    <registered>تم التثبيت. فعّل شريط الأدوات ومؤشر الإدخال في Windows.</registered>
+    <ready>تم التثبيت. انقر بزر الفأرة الأيمن على شريط المهام واختر «{0}» من قائمة «أشرطة الأدوات».</ready>
+    <upgrade>يوجد إصدار أقدم. إذا كانت علامة الاختيار ظاهرة بجانب «{0}» في قائمة «أشرطة الأدوات»، فأزلها ثم انقر على «تثبيت».</upgrade>
+    <removed>تم إلغاء التثبيت.</removed><inUse>تم إلغاء التسجيل. لا يزال مستكشف الملفات يستخدم الملف القديم. انقر على «إلغاء التثبيت» مرة أخرى بعد تسجيل الدخول التالي لحذفه.</inUse>
+    <uncheck>انقر بزر الفأرة الأيمن على شريط المهام وأزل علامة الاختيار عن «{0}» من قائمة «أشرطة الأدوات»، ثم حاول مرة أخرى.</uncheck>
+    <unsupported>يتطلب هذا التصحيح شريط المهام الكلاسيكي في Windows 10 بإصدار 64 بت، من الإصدار 2004 إلى 22H2.</unsupported>
+    <ownership>إدخال التسجيل الحالي تابع لمكوّن آخر. لم تُجرَ أي تغييرات.</ownership>
+    <checksum>المكوّن المثبّت لا يطابق هذه الحزمة. ألغِ تثبيته ثم حاول مرة أخرى.</checksum>
+    <refreshError>تعذّر تحديث قائمة أشرطة الأدوات: {0}</refreshError>
+  </locale>
+</locales>
