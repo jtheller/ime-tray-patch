@@ -4,6 +4,12 @@
 
 Keep one taskbar slot when switching between apps that use different input methods. With Microsoft Pinyin, for example, the slot shows the native **中 / 英** mode button. Switch to an app using an English keyboard and the original clickable **ENG** selector takes its place. Windows still remembers the input method for each app.
 
+![Before and after: Pinyin and Japanese lose their extra selector, ENG stays the same, and the volume icon lines up across all three keyboards.](docs/images/layout-en.png)
+
+On a real Windows 10 taskbar with the patch enabled, Pinyin shows just **中** beside the touchpad icon:
+
+![Windows 10 taskbar crop showing the touch keyboard, touchpad and native 中 mode button, with no 拼 selector.](docs/images/pinyin-taskbar.png)
+
 **Upgrading from the original release:** Right-click the taskbar, open **Toolbars**, and clear the old **IME 单格状态** entry. Open the new installer, click **Install**, then select **Toolbars → Compact IME Indicator** on English Windows. On other display languages, select the name shown by the installer. There is no need to uninstall first.
 
 **First install:** Open the installer, click **Install**, then enable the item shown in the taskbar's **Toolbars** menu. Use a regular Windows account and leave the Windows input indicator enabled. If you use Windhawk's original IME Tray Icon Fix, turn that mod off first.
