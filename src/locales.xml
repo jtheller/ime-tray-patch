@@ -2,7 +2,8 @@
 <!-- One catalog for the installer and Explorer's native STRINGTABLE. langids
      are Windows resource language IDs (hex); {0} is a name, state or OS error. -->
 <locales>
-  <locale tag="en" langids="0409 0009 0809 0000">
+  <!-- Windows loads LANG_NEUTRAL (0000) before the user's display language. -->
+  <locale tag="en" langids="0409 0009 0809">
     <name>Compact IME Indicator</name>
     <purpose>Keep the input mode button in one taskbar slot. Standard keyboards keep their language selector.</purpose>
     <guide>Click Install, then right-click the taskbar and select Toolbars → {0}. Clear the same item to restore the original layout.</guide>
